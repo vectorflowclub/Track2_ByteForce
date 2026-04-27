@@ -1,0 +1,50 @@
+# Dataset (DO NOT UPLOAD TO GITHUB)
+Offroad_Segmentation_Training_Dataset/
+Offroad_Segmentation_testImages/
+*.zip
+*.tar.gz
+*.rar
+
+# Node / React Dashboard
+node_modules/
+dist/
+build/
+.npm
+npm-debug.log*
+yarn-error.log*
+yarn-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+.env
+.venv
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
